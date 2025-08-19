@@ -8,5 +8,15 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('Counter-App-Angular');
+ count=0
+
+ handleIncrement(){
+  this.count = this.count+1
+ }
+  handledecrement(){
+  this.count = this.count-1
+}
+  handleReset(){
+  this.count=0
+}
 }
